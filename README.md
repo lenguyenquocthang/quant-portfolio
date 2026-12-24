@@ -19,7 +19,6 @@ Each project has its own repository with data, Python code, a research report an
 |---|---|---|
 | [sleep-disorder-logit](https://github.com/lenguyenquocthang/sleep-disorder-logit) | Logit, Firth penalisation, grouped cross-validation, cluster-robust errors, multinomial logit | BMI is the strongest predictor; AUC is 0.925 under cross-validation grouped by profile (small public dataset, methodological exercise) |
 | [frontier-markets-copula-research](https://github.com/lenguyenquocthang/frontier-markets-copula-research) | GJR-GARCH-copula, ARMA-APARCH, DCC, spillover index, wavelet coherence | Summaries of three team research reports; frontier–US dependence is concentrated in the lower tail and rises after COVID-19 |
-| [quant-coursework-reviews](https://github.com/lenguyenquocthang/quant-coursework-reviews) | VAR, ARIMA/GARCH, VaR/ES, binomial trees, Vasicek MLE | Methodology notes |
 
 ## Approach
 
