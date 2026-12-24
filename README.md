@@ -2,6 +2,8 @@
 
 **Le Nguyen Quoc Thang**, MSc student in Mathematical Economics. Research interests: algorithmic trading, volatility forecasting, and data science for financial time series.
 
+**[Project catalogue](https://lenguyenquocthang.github.io/quant-portfolio/)**: nine studies with a key figure each, links to every overview page, scroll presentation and report, and a table of methods by project (Vietnamese/English).
+
 ## Research projects
 
 Each project has its own repository with data, Python code, a research report and a scroll presentation (Vietnamese/English).
