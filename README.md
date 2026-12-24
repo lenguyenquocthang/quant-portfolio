@@ -1,18 +1,31 @@
 # Quantitative Finance & Econometrics Portfolio
 
-**Le Nguyen Quoc Thang** — MSc student in Mathematical Economics; research interests: algorithmic trading, volatility forecasting, and data science for financial time series.
+**Le Nguyen Quoc Thang**, MSc student in Mathematical Economics. Research interests: algorithmic trading, volatility forecasting, and data science for financial time series.
 
-Each project below re-examines my own coursework, thesis or student research with a "referee" mindset: **re-estimated from the raw data, audited for data and specification errors, and corrected**. Where the original conclusion changes, the README says so. Each project lives in its own repository.
+## Research projects
 
-| Project | Methods | Headline finding |
+Each project has its own repository with data, Python code, a research report and a scroll presentation (Vietnamese/English).
+
+| Project | Methods | Main findings |
 |---|---|---|
-| [bank-nim-determinants](https://github.com/lenguyenquocthang/bank-nim-determinants) | Panel FE/RE/TWFE, Mundlak, wild cluster bootstrap, Ho–Saunders, Nickell bias, rolling-origin forecasts | A mis-coded dummy flipped the COVID sign; year-level macro effects are not robust; the structural model loses to a naive forecast |
-| [bank-nim-practicum](https://github.com/lenguyenquocthang/bank-nim-practicum) | Within/between decomposition, wild bootstrap with G = 6 | SIZE and CAP effects are between-bank, not within-bank |
-| [single-index-model-vn-banks](https://github.com/lenguyenquocthang/single-index-model-vn-banks) | SIM, HAC betas, Dimson/Blume, Breusch–Pagan LM, two-index model, EGP, block bootstrap | The "return" series was a ratio of log prices, distorting betas; EGP does not beat equal weight out of sample |
-| [sleep-disorder-logit](https://github.com/lenguyenquocthang/sleep-disorder-logit) | Logit, separation, Firth, grouped CV, cluster-robust SE, multinomial logit | Naive CV overstates AUC (duplicate profiles); an omitted BMI variable drives the result |
-| [frontier-markets-copula-research](https://github.com/lenguyenquocthang/frontier-markets-copula-research) | GJR-GARCH-copula, ARMA-APARCH/DCC, spillover index, wavelets | Frontier–US dependence is lower-tail and rises after COVID-19 |
-| [quant-coursework-reviews](https://github.com/lenguyenquocthang/quant-coursework-reviews) | VAR, ARIMA/GARCH, VaR/ES, binomial trees, Vasicek MLE | Reviews of specification, backtesting and benchmark issues |
+| **US trade, inflation and growth, 1970–2021**<br>[Repository](https://github.com/lenguyenquocthang/us-trade-inflation-growth-var) · [Site](https://lenguyenquocthang.github.io/us-trade-inflation-growth-var/) | VAR, Granger tests with HC3 errors, bootstrap impulse responses, Cholesky and generalised FEVD, Johansen, Diebold–Mariano | An export shock goes with GDP growth 0.88 pp higher in the same year and 0.58 pp lower a year later; the growth–inflation link is confined to 1972–1982; the VAR does not beat the historical mean out of sample |
+| **Net interest margin of Vietnamese banks, 2013–2023**<br>[Repository](https://github.com/lenguyenquocthang/nim-determinants-vietnam-banks) · [Site](https://lenguyenquocthang.github.io/nim-determinants-vietnam-banks/) | Pooled OLS, FEM, REM, FGLS, Mundlak, wild cluster bootstrap, Nickell bias, rolling-origin forecasts | Higher capital and loan-to-deposit ratios go with a higher NIM, bad loans with a lower one; macro effects are weakly identified with 11 years; last year's NIM is the better forecast |
+| **Net interest margin of Vietnamese banks, 2018–2023**<br>[Repository](https://github.com/lenguyenquocthang/nim-determinants-vietnam-banks-2018-2023) · [Site](https://lenguyenquocthang.github.io/nim-determinants-vietnam-banks-2018-2023/) | FEM with bank-clustered errors, within/between decomposition, wild bootstrap by year, PGBank case study | A 1-pp higher bad-loan ratio goes with a 0.055-pp lower NIM; the equity effect is between banks, not within them |
+| **Systematic risk of Vietnamese bank stocks, 2020–2024**<br>[Repository](https://github.com/lenguyenquocthang/single-index-model-vn-banks) · [Site](https://lenguyenquocthang.github.io/single-index-model-vn-banks/) | Single-index model, HAC errors, Dimson and Blume betas, Breusch–Pagan LM, two-index model, EGP portfolio, block bootstrap | Eight of 12 betas exceed 1; a banking-sector factor remains after the market; the EGP portfolio does not beat equal weight out of sample |
 
-Raw data are not distributed; each repo's README says what is needed. The reusable panel diagnostics (Mundlak/Wooldridge/Pesaran tests, wild cluster bootstrap, Ho–Saunders, Nickell Monte Carlo, rolling-origin evaluation) are in `src/panelkit` of the two bank-NIM repos.
+## Other work
 
-Principles: audit encodings and units before modelling; match inference to the true number of independent clusters; test whether a model beats a naive benchmark out of sample; report effect sizes next to p-values.
+| Project | Methods | Content |
+|---|---|---|
+| [sleep-disorder-logit](https://github.com/lenguyenquocthang/sleep-disorder-logit) | Logit, Firth penalisation, grouped cross-validation, cluster-robust errors, multinomial logit | BMI is the strongest predictor; AUC is 0.925 under cross-validation grouped by profile (small public dataset, methodological exercise) |
+| [frontier-markets-copula-research](https://github.com/lenguyenquocthang/frontier-markets-copula-research) | GJR-GARCH-copula, ARMA-APARCH, DCC, spillover index, wavelet coherence | Summaries of three team research reports; frontier–US dependence is concentrated in the lower tail and rises after COVID-19 |
+| [quant-coursework-reviews](https://github.com/lenguyenquocthang/quant-coursework-reviews) | VAR, ARIMA/GARCH, VaR/ES, binomial trees, Vasicek MLE | Methodology notes |
+
+## Approach
+
+- Check data, units and variable coding before modelling.
+- Match inference to the number of independent clusters or years.
+- Test models against a simple benchmark out of sample.
+- Report effect sizes and intervals alongside p-values.
+
+Academic analysis, not investment advice.
