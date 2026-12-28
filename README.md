@@ -2,11 +2,11 @@
 
 **Lê Nguyễn Quốc Thắng**, MSc student in Mathematical Economics. Research interests: algorithmic trading, volatility forecasting, and data science for financial time series.
 
-**[Project catalogue](https://lenguyenquocthang.github.io/quant-portfolio/)**: eight studies, each shown through its own observations and its main result, with links to every overview page, scroll presentation and report, a comparison of out-of-sample results and a table of methods (Vietnamese/English).
+**[Project catalogue](https://lenguyenquocthang.github.io/quant-portfolio/)**: eight studies, each shown through its own observations and its main result, with links to every overview page, presentation and report, a comparison of out-of-sample results and a table of methods (Vietnamese/English).
 
 ## Research projects
 
-Each project has its own repository with Python code, a research report and a scroll presentation (Vietnamese/English). Three repositories include their data; the five that use market prices describe the source and how to obtain it, because the prices belong to their providers.
+Each project has its own repository with Python code, a research report and a presentation (Vietnamese/English). Three repositories include their data; the five that use market prices describe the source and how to obtain it, because the prices belong to their providers.
 
 | Project | Methods | Main findings |
 |---|---|---|
