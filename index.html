@@ -95,7 +95,7 @@ svg .l{fill:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
  tbody th,thead td{position:sticky;left:0;background:var(--paper);z-index:1;min-width:138px;max-width:150px;font-size:14px;line-height:1.3;padding-right:10px}table{min-width:700px}}
 @media (max-width:480px){.ctl a{display:none}.who{max-width:calc(100% - 130px)}}
 @media print{.ctl,.play,.lk{display:none}}
-</style></head><body>
+</style><style id="layout-guard">h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}html body .nw{display:inline;white-space:nowrap;margin:0;padding:0;border:0;background:none;font:inherit;color:inherit}html body h1{line-height:1.16!important}</style></head><body>
 <header class="hero"><div class="who"><b>Lê Nguyễn Quốc Thắng</b><span class="vi">Học viên Thạc sĩ Toán kinh tế</span><span class="en">MSc student in Mathematical Economics</span></div>
 <div class="lead"><h1><span class="vi">Danh&nbsp;mục đề&nbsp;tài<br>định&nbsp;lượng</span><span class="en">Quantitative research catalogue</span></h1><p><span class="vi">Tám nghiên cứu về rủi ro thị trường, dự báo chuỗi thời gian và ngân hàng Việt Nam. Mỗi đề tài có bản trình bày, báo cáo và mã Python.</span><span class="en">Eight studies on market risk, time-series forecasting and Vietnamese banks. Each has a presentation, a report and Python code.</span></p></div>
 <nav class="idx" aria-label="Đề tài · Studies"><ol>
@@ -297,4 +297,12 @@ LG.onclick=function(){R.lang=vi()?'en':'vi';put('qp-lang',R.lang);redo()};TH.onc
 if(DK.addEventListener)DK.addEventListener('change',redo);var rz=0,lw=0;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){if(innerWidth===lw&&innerWidth<=1000)return;lw=innerWidth;redo()},140)});
 ui();var once=false;function boot(){if(once)return;once=true;lw=innerWidth;all();start()}(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(boot);setTimeout(boot,1500);
 window.__cat={go:go,stop:stop,busy:function(){return!!raf}}})();
+</script><script id="layout-guard-js">window.__nw=function(root){
+ var T=/COVID-19|\d+\s×\s\d+(?:\s=\s\d+(?:\s(?:quan sát|observations))?)?|\d+–\d+|S&P 500|VN-Index|Student-t|p-value|[A-Z]{2,}-[A-Z]{2,}|Rot-[A-Z]\w+|(?<![\p{L}\d])[pt](?:\s?bootstrap)?\s?[=<>≥≤]\s?[−-]?\d[\d.,]*\d|(?<![\p{L}])(?:Bảng|Hình|Phần|Chương|Table|Figure|Section)\s\d+|\d[\d.,]*%?\s(?:tuần|phiên|năm|điểm|ngày|lần|quý|tháng|đồng|USD|cent|biến|dòng|hồ sơ|ngân hàng|thị trường|quan sát|weeks?|sessions?|years?|days?|times|months?|points?|banks?|markets?|observations?)(?![\p{L}])/gu;
+ root=root||document;var L=[];
+ root.querySelectorAll('p,li,h1,h2,h3,h4,td,th,dd,dt,figcaption,div>span,.stat span,.ez,.q,.sum').forEach(function(e){if(e.closest('svg,.katex,header,nav,button,.stage,#ov,#lbl'))return;
+  var w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),t;while(t=w.nextNode()){if(t.parentElement.closest('.nw,.katex,script,style,code,sub,sup'))continue;T.lastIndex=0;if(T.test(t.data)&&!/\$/.test(t.data))L.push(t)}});
+ L=[...new Set(L)];L.forEach(function(t){var f=document.createDocumentFragment(),i=0,m;T.lastIndex=0;while(m=T.exec(t.data)){if(m.index>i)f.append(t.data.slice(i,m.index));var s=document.createElement('span');s.className='nw';s.textContent=m[0];f.append(s);i=m.index+m[0].length}if(i<t.data.length)f.append(t.data.slice(i));t.replaceWith(f)})};
+(function(){var k;function go(){clearTimeout(k);k=setTimeout(function(){window.__nw()},120)}go();addEventListener('load',go);new MutationObserver(go).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+document.addEventListener('click',go)})();
 </script></body></html>
